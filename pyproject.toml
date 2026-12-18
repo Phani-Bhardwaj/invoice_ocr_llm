@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "invoice-intelligence-agent"
+version = "1.0.0"
+description = "Multi-provider invoice extraction with Groq, OpenAI and Gemini"
+requires-python = ">=3.10"
+dependencies = [
+  "python-dotenv>=1.0.0",
+  "groq>=0.11.0",
+  "openai>=1.50.0",
+  "google-genai>=1.0.0",
+]
+
+[project.optional-dependencies]
+excel = ["pandas>=2.2.0", "openpyxl>=3.1.5"]
+dev = ["pytest>=8.0.0"]
+
+[project.scripts]
+invoice-intelligence = "invoice_intelligence_agent.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["invoice_intelligence_agent*"]
