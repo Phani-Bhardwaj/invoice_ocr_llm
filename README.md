@@ -175,6 +175,14 @@ The `agensi_invoice_intelligence/` directory contains the agent skill instructio
 - Rotate any API key that has been accidentally exposed.
 - Apply your organization's data-handling and provider-retention requirements before processing confidential invoices.
 
-## License
+## Copyright and licensing
 
-No license is currently specified. Contact the repository owner before reusing or redistributing this project.
+Copyright © 2026 Phani Bhardwaj. All rights reserved.
+
+Unless a separate written agreement says otherwise, this repository's original source code and documentation are proprietary. No licence or permission is granted to copy, modify, publish, distribute, sublicense, or commercially exploit the project.
+
+For permission to use the software, commercial licensing, enterprise deployment, source-code access, or partnership enquiries, contact the repository owner through GitHub.
+
+Third-party dependencies, model providers, trademarks, and other externally owned materials remain subject to their respective owners' terms and licences. This notice does not change those third-party rights.
+
+**Important:** This notice describes the owner's intended terms for future use. Because this repository was previously public, it does not automatically revoke permissions or rights that may already have arisen from earlier access, copies, or agreements. Obtain legal advice before relying on it for an exclusive sale or enforcement.
